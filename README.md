@@ -4,6 +4,10 @@ AI drafts a LinkedIn post, a second AI reviews it, and **nothing is saved until 
 
 ![Workflow canvas](screenshots/workflow-canvas.png)
 
+## Demo
+
+[Watch the walkthrough video](video/LinkedIn-Post-Approval.mp4) (44s, a silent walkthrough made from the run's screenshots).
+
 ## How it works
 
 | # | Node | What it does |
